@@ -70,13 +70,38 @@
             </a>
 
             <!-- Nav Links -->
-            <nav class="hidden md:flex items-center gap-8 font-heading font-semibold text-xs tracking-wider text-slate-600 uppercase">
-                <a href="#beranda" class="hover:text-brandPrimary transition-colors">Beranda</a>
-                <a href="#tentang" class="hover:text-brandPrimary transition-colors">Tentang Kami</a>
-                <a href="#menu" class="hover:text-brandPrimary transition-colors">Daftar Menu</a>
-                <a href="#order" class="hover:text-brandPrimary transition-colors">Order Online</a>
-                <a href="#lokasi" class="hover:text-brandPrimary transition-colors">Lokasi Outlet</a>
-            </nav>
+<nav class="hidden md:flex items-center gap-8 font-heading font-semibold text-xs tracking-wider text-slate-600 uppercase">
+    <a href="#beranda" class="hover:text-brandPrimary transition-colors">Beranda</a>
+    <a href="#tentang" class="hover:text-brandPrimary transition-colors">Tentang Kami</a>
+    <a href="#menu" class="hover:text-brandPrimary transition-colors">Daftar Menu</a>
+    
+    <!-- Dropdown Artikel -->
+    <div class="relative group py-2">
+        <button type="button" class="flex items-center gap-1 hover:text-brandPrimary transition-colors uppercase">
+            Artikel
+            <svg class="w-3.5 h-3.5 transition-transform duration-200 group-hover:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+            </svg>
+        </button>
+
+        <!-- Sub Menu Dropdown -->
+        <div class="absolute left-0 top-full w-56 bg-white border border-slate-100 rounded-lg shadow-lg py-2 opacity-0 invisible translate-y-2 group-hover:opacity-100 group-hover:visible group-hover:translate-y-0 transition-all duration-200 z-50">
+            <a href="artikel-mie-ayam.html" class="block px-4 py-2.5 text-slate-600 hover:bg-slate-50 hover:text-brandPrimary transition-colors">
+                Tutorial Mie Ayam & Yamin
+            </a>
+            <a href="artikel-thai-tea.html" class="block px-4 py-2.5 text-slate-600 hover:bg-slate-50 hover:text-brandPrimary transition-colors">
+                Resep Thai Tea & Green Tea
+            </a>
+            <a href="edukasi-saham-emas.html" class="block px-4 py-2.5 text-slate-600 hover:bg-slate-50 hover:text-brandPrimary transition-colors">
+                Edukasi Saham Emas
+            </a>
+        </div>
+    </div>
+
+    <a href="#order" class="hover:text-brandPrimary transition-colors">Order Online</a>
+    <a href="#lokasi" class="hover:text-brandPrimary transition-colors">Lokasi Outlet</a>
+</nav>
+
 
             <!-- Header Action Buttons -->
             <div class="flex items-center gap-3">
